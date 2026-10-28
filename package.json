@@ -7,10 +7,10 @@
     "apps/*"
   ],
   "scripts": {
-    "dev:backend": "npm run dev --workspace=apps/backend",
-    "dev:frontend": "npm run dev --workspace=apps/frontend",
-    "build:backend": "npm run build --workspace=apps/backend",
-    "build:frontend": "npm run build --workspace=apps/frontend",
+    "dev:backend": "node init && npm run dev --workspace=apps/backend",
+    "dev:frontend": "node init && npm run dev --workspace=apps/frontend",
+    "build:backend": "node init && npm run build --workspace=apps/backend",
+    "build:frontend": "node init && npm run build --workspace=apps/frontend",
     "test": "npm run test --workspace=apps/backend",
     "test:backend": "npm run test --workspace=apps/backend",
     "typecheck": "npm run typecheck --workspace=apps/backend && npm run typecheck --workspace=apps/frontend",
